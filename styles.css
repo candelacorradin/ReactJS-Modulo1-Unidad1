@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+    --color-principal: #4A3A28;
+    --color-secundario: #C9B9AB;
+    --color-fondo: #F6F4F2;
+    --fuente-base: 'Afacad Flux', Helvetica, Arial, sans-serif;
+    --fuente-titulos: 'Instrument Serif', serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+}
+
+.sans-serif {
+    font-family: var(--fuente-base);
+    color: var(--color-principal);
+}
+
+.serif {
+    font-family: var(--fuente-titulos);
+    color: var(--color-principal);
+}
+
+/* Estilos específicos para el header */
+
+header {
+    background-color: var(--color-secundario);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0rem 10rem;
+}
+
+#blanco {
+    color: var(--color-fondo);
+    font-size: 1.5em;
+    letter-spacing: .2rem;
+    text-transform: uppercase;
+}
+
+#name {
+    line-height: 1;
+    justify-content: center;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+ul li a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-principal);
+}
+
+ul li a:hover {
+    color: var(--color-fondo);
+}
+
+/* Estilos específicos para el main */
+
+main {
+    background-color: var(--color-fondo);
+    padding: 40px;
+    padding: 5rem 10rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
+}
+
+img {
+    max-width: 300px;
+    max-height: 300px;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: var(--color-principal) 4px solid;
+    box-shadow: var(--color-secundario) 10px 10px 0px;
+}
+
+ol {
+    list-style: decimal-leading-zero;
+    padding-left: 2rem;
+}
+
+ol li {
+    font-size: 1.1rem;
+    line-height: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-fondo);
+    border: var(--color-principal) 4px solid;
+    box-shadow: var(--color-secundario) 10px 10px 0px;
+    padding: 2rem;
+    margin-top: 6rem;
+    border-radius: 2rem;
+}
+
+form input,
+form select {
+    padding: 0.75rem;
+    border: var(--color-principal) 2px solid;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+form button {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    margin-top: 2rem;
+}
+
+form button:hover {
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+}
+
+/* Estilos específicos para el footer */
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: var(--color-secundario);
+    text-align: center;
+}
+
+/* Responsive media queries */
+
+@media (max-width: 1024px) {
+
+    
+    header {
+        padding: 0rem 4rem;
+    }
+
+    #name {
+        text-align: center;
+    }
+
+    main {
+        padding: 4rem 4rem;
+    }
+
+    .perfil {
+        gap: 2rem;
+    }
+
+    form {
+        padding: 1.5rem;
+        margin-top: 4rem;
+        max-width: 85%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem 2rem;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+
+    .perfil {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    img {
+        max-width: 220px;
+        max-height: 220px;
+    }
+
+    main {
+        padding: 3rem 2rem;
+    }
+
+    form {
+        margin-top: 3rem;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #blanco {
+        font-size: 1.2em;
+        letter-spacing: 0.1rem;
+    }
+
+    ul {
+        gap: 0.8rem;
+    }
+
+    main {
+        padding: 2rem 1rem;
+    }
+
+    article {
+        gap: 1.5rem;
+    }
+
+    .perfil {
+        gap: 1rem;
+    }
+
+    form input,
+    form select,
+    form button {
+        font-size: 0.95rem;
+    }
+
+    form {
+        padding: 1rem;
+        border-radius: 1rem;
+    }
+}
