@@ -4,6 +4,12 @@
 
 Este proyecto consiste en una página web personal desarrollada con HTML y CSS. La página presenta información profesional, enlaces de interés, una breve presentación personal y un formulario de contacto, utilizando una estructura semántica y estilos personalizados.
 
+## Demo online
+
+El proyecto se encuentra publicado mediante GitHub Pages:
+
+https://candelacorradin.github.io/ReactJS-Modulo1-Unidad1/
+
 ## Tecnologías utilizadas
 
 * HTML5
