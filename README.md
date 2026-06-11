@@ -1,4 +1,4 @@
-# Modulo 1
+# Modulo 1 Unidad 1
 
 ## Descripción
 
@@ -15,13 +15,13 @@ Este proyecto consiste en una página web personal desarrollada con HTML y CSS. 
 1. Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/candelacorradin/ReactJS-Modulo1-Unidad1.git
 ```
 
 2. Acceder a la carpeta del proyecto:
 
 ```bash
-cd NOMBRE_DEL_REPOSITORIO
+cd ReactJS-Modulo1-Unidad1
 ```
 
 3. Abrir el archivo `index.html` en cualquier navegador web.
